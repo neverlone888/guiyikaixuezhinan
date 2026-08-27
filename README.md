@@ -4,7 +4,7 @@
 
 ## 在线访问
 
-- GitHub Pages：https://neverlone888.github.io/guiyiruxuezhinan/
+- GitHub Pages：https://neverlone888.github.io/guiyikaixuezhinan/
 
 ## 本地预览
 
@@ -31,3 +31,4 @@
 ## 说明
 
 本站为新生入学公益指引，内容仅供新生参考，具体安排以贵州医科大学官方通知为准。
+
