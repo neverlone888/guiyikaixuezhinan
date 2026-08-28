@@ -2,26 +2,26 @@
    贵州医科大学入学指南 · 全局样式
    ========================================================= */
 :root{
-  --primary:#0B5FA5;
-  --primary-dark:#08447A;
-  --primary-deep:#052E52;
-  --primary-light:#E8F1FA;
-  --primary-lighter:#F2F7FC;
-  --accent:#0FA88B;
-  --accent-dark:#0B7E68;
-  --accent-light:#E5F6F1;
-  --warm:#F59E0B;
-  --warm-light:#FEF3DF;
-  --red:#E4572E;
-  --red-light:#FCEAE4;
-  --bg:#F5F8FC;
+  --primary:#B0120C;
+  --primary-dark:#8F0E08;
+  --primary-deep:#5E0A06;
+  --primary-light:#F7E2E0;
+  --primary-lighter:#FBF0EE;
+  --accent:#E8642C;
+  --accent-dark:#C84A18;
+  --accent-light:#FBE9DF;
+  --warm:#E8A33D;
+  --warm-light:#FDF1DD;
+  --red:#D84315;
+  --red-light:#FCE9E2;
+  --bg:#FAF5F3;
   --card:#FFFFFF;
   --text:#22303E;
-  --text-muted:#5E6E7E;
-  --border:#E3EAF2;
-  --shadow-sm:0 1px 2px rgba(8,68,122,.06),0 4px 12px rgba(8,68,122,.06);
-  --shadow-md:0 6px 18px rgba(8,68,122,.10);
-  --shadow-lg:0 16px 40px rgba(8,68,122,.14);
+  --text-muted:#6B5956;
+  --border:#EFDFDB;
+  --shadow-sm:0 1px 2px rgba(94,10,6,.06),0 4px 12px rgba(94,10,6,.06);
+  --shadow-md:0 6px 18px rgba(94,10,6,.10);
+  --shadow-lg:0 16px 40px rgba(94,10,6,.14);
   --radius:16px;
   --radius-sm:10px;
   --font:"PingFang SC","Microsoft YaHei","Source Han Sans SC","Noto Sans SC",system-ui,-apple-system,sans-serif;
@@ -33,7 +33,7 @@ img{max-width:100%;display:block}
 a{color:var(--primary);text-decoration:none}
 a:hover{color:var(--primary-dark)}
 ul,ol{list-style:none}
-::selection{background:rgba(11,95,165,.18)}
+::selection{background:rgba(176,18,12,.16)}
 
 .container{width:min(1180px,92%);margin:0 auto}
 .section{padding:72px 0}
@@ -45,7 +45,7 @@ ul,ol{list-style:none}
 .section-title::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:6px;border-radius:4px;background:linear-gradient(180deg,var(--primary),var(--accent))}
 
 /* ---------- 顶部导航 ---------- */
-.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);border-top:4px solid var(--primary-dark)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
 .brand .logo{width:42px;height:42px;flex:none;display:grid;place-items:center;background:linear-gradient(135deg,var(--primary),var(--accent));border-radius:12px;box-shadow:var(--shadow-sm)}
@@ -63,7 +63,7 @@ ul,ol{list-style:none}
 /* ---------- 页首横幅 ---------- */
 .page-hero{position:relative;overflow:hidden;background:linear-gradient(120deg,var(--primary-deep) 0%,var(--primary-dark) 45%,var(--primary) 100%);color:#fff;padding:64px 0 70px}
 .page-hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.14) 1.5px,transparent 1.5px);background-size:26px 26px;opacity:.5}
-.page-hero::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(15,168,139,.5),transparent 65%)}
+.page-hero::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(232,164,61,.42),transparent 65%)}
 .page-hero .container{position:relative;z-index:2}
 .page-hero .crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:rgba(255,255,255,.78);margin-bottom:16px}
 .page-hero .crumb a{color:rgba(255,255,255,.85)}
@@ -75,9 +75,9 @@ ul,ol{list-style:none}
 .page-hero .hero-tags span{font-size:13px;padding:6px 14px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.08)}
 
 /* ---------- 首页 Hero ---------- */
-.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,var(--primary-deep) 0%,var(--primary-dark) 40%,var(--primary) 68%,#0E8FA6 100%)}
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,var(--primary-deep) 0%,var(--primary-dark) 38%,var(--primary) 68%,#E22B1B 100%)}
 .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.16) 1.5px,transparent 1.5px);background-size:30px 30px;opacity:.55}
-.hero::after{content:"";position:absolute;left:8%;bottom:-34%;width:60vw;height:60vw;max-width:760px;max-height:760px;border-radius:50%;background:radial-gradient(circle,rgba(15,168,139,.35),transparent 62%)}
+.hero::after{content:"";position:absolute;left:8%;bottom:-34%;width:60vw;height:60vw;max-width:760px;max-height:760px;border-radius:50%;background:radial-gradient(circle,rgba(232,164,61,.32),transparent 62%)}
 .hero .container{position:relative;z-index:2;padding:96px 0 110px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
 .hero-badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);padding:7px 16px;border-radius:999px;margin-bottom:22px}
 .hero-badge .dot{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 4px rgba(74,222,128,.25)}
@@ -138,7 +138,7 @@ ul,ol{list-style:none}
 .callout svg{width:22px;height:22px;flex:none;margin-top:3px}
 .callout b{display:block;margin-bottom:2px}
 .callout p{font-size:14.5px}
-.callout.info{background:var(--primary-lighter);border-color:#C7DCF0;color:#124B7D}
+.callout.info{background:var(--primary-lighter);border-color:#EBC7C0;color:#7A1E12}
 .callout.info svg{color:var(--primary)}
 .callout.warn{background:var(--warm-light);border-color:#F3D9A9;color:#8A5A00}
 .callout.warn svg{color:var(--warm)}
@@ -176,7 +176,7 @@ ul,ol{list-style:none}
 .search-box{position:relative;flex:1;min-width:260px;max-width:420px}
 .search-box svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--text-muted)}
 .search-box input{width:100%;padding:12px 16px 12px 44px;border:1.5px solid var(--border);border-radius:12px;font-size:15px;font-family:var(--font);background:#fff;outline:none;transition:.2s}
-.search-box input:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(11,95,165,.12)}
+.search-box input:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(176,18,12,.12)}
 .faq-cats{display:flex;flex-wrap:wrap;gap:8px}
 .faq-cat{padding:7px 14px;border-radius:999px;border:1.5px solid var(--border);background:#fff;font-size:13px;font-weight:600;color:var(--text-muted);cursor:pointer;transition:.2s;font-family:var(--font)}
 .faq-cat:hover{border-color:var(--primary);color:var(--primary)}

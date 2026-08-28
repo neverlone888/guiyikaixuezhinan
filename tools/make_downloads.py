@@ -15,12 +15,12 @@ FONT = 'STSong-Light'
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'assets', 'downloads')
 os.makedirs(OUT, exist_ok=True)
 
-PRIMARY = HexColor('#0B5FA5')
-PRIMARY_DARK = HexColor('#08447A')
-ACCENT = HexColor('#0FA88B')
+PRIMARY = HexColor('#B0120C')
+PRIMARY_DARK = HexColor('#8F0E08')
+ACCENT = HexColor('#E8642C')
 WARM = HexColor('#F59E0B')
 GREY = HexColor('#5E6E7E')
-LIGHT = HexColor('#E8F1FA')
+LIGHT = HexColor('#F7E2E0')
 
 def styles():
     title = ParagraphStyle('title', fontName=FONT, fontSize=20, leading=28, textColor=PRIMARY_DARK, spaceAfter=2)
